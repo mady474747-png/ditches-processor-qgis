@@ -1,0 +1,11 @@
+[general]
+name=Ditches Processor
+qgisMinimumVersion=3.0
+description=Assigns ditch names and railway chainage stations to ditch line features
+version=1.0.0
+author=AAJ-AAN GIS
+email=
+about=Select three shapefiles — ditch lines, ditch text labels, and railway station labels — and produce a combined output shapefile with NAME, STA_START, and STA_END attributes assigned to each ditch line.
+tracker=
+repository=
+hasProcessingProvider=no
